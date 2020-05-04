@@ -1,1 +1,0 @@
-Writeups for TigerKing DerpCon 2020
