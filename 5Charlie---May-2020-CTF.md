@@ -18,22 +18,22 @@
 
 [HR Server Woes - Zimmerman's Tools](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20hr%20server%20woes.pdf)
 
-[Jester - PCAP, ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20jester.pdf)
+[Jester - PCAP, ImpHash, JA3](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20jester.pdf)
 
-[KeePass - ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20keepass.pdf)
+[KeePass - JohnTheRipper, KeePass](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20keepass.pdf)
 
-[Memory Fundamentals - ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20memoryfunds.pdf)
+[Memory Fundamentals - Art of Memory Forensics](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20memoryfunds.pdf)
 
-[ROT of a Different Sort - ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20ROT%20of%20a%20diff.pdf)
+[ROT of a Different Sort - ROT i](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20ROT%20of%20a%20diff.pdf)
 
-[Shodan - ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20shodan.pdf)
+[Shodan - Showdan Basics](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20shodan.pdf)
 
-[Something Wicked - ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20Something%20Wicked.pdf)
+[Something Wicked - Linux Volatiliy, sqlite](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20Something%20Wicked.pdf)
 
-[Spin Me Right Round - ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20spin%20me.pdf)
+[Spin Me Right Round - Volatility, Volshell, Stuxnet](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20spin%20me.pdf)
 
-[Sprint - ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20sprint.pdf)
+[Sprint - Bin File, Strings](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20sprint.pdf)
 
 [Stego Troll - Text Stego](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20stego%20troll.pdf)
 
-[Thanks for all the Cash - ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20Thanks%20for%20all%20the%20cash.pdf)
+[Thanks for all the Cash - Volatility, Zeus](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20Thanks%20for%20all%20the%20cash.pdf)
