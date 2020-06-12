@@ -4,21 +4,21 @@
 
 [Boo - Linux File System Dump](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20boo.pdf)
 
-[Covert Channels - ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20Covert%20Channels.pdf)
+[Covert Channels - PCAP Hidden Messages](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20Covert%20Channels.pdf)
 
-[Follow The Trail - ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20Follow%20The%20Trail.pdf)
+[Follow The Trail - PCAP Timing](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20Follow%20The%20Trail.pdf)
 
-[Future Hacker - ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20future%20hacker.pdf)
+[Future Hacker - PCAP/Modified Router Firmware](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20future%20hacker.pdf)
 
-[Globomantics - ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20globomantics.pdf)
+[Globomantics - Kibana](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20globomantics.pdf)
 
-[Honey Badger 1 - ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20honey%20badger-1.pdf)
+[Honey Badger 1 - Volatility, Worm](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20honey%20badger-1.pdf)
 
-[Honey Badger 2 - ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20honey%20badger-2.pdf)
+[Honey Badger 2 - Volatility, Malware](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20honey%20badger-2.pdf)
 
-[HR Server Woes - ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20hr%20server%20woes.pdf)
+[HR Server Woes - Zimmerman's Tools](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20hr%20server%20woes.pdf)
 
-[Jester - ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20jester.pdf)
+[Jester - PCAP, ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20jester.pdf)
 
 [KeePass - ](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20keepass.pdf)
 
