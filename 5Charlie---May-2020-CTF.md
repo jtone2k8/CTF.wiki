@@ -26,6 +26,8 @@
 
 [Memory Fundamentals - Art of Memory Forensics](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20memoryfunds.pdf)
 
+[Polyglot - Esoteric Programming](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20Polyglot.pdf)
+
 [ROT of a Different Sort - ROT i](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20ROT%20of%20a%20diff.pdf)
 
 [Shodan - Showdan Basics](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20shodan.pdf)
