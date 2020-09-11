@@ -1,6 +1,6 @@
 Welcome to the CTF wiki!
 
-[2020 5Charlie - Round 1](https://github.com/jtone2k8/CTF/wiki/5Charlie---March-April-2020---CTF)
+[2020 5Charlie - Round 1](https://github.com/jtone2k8/CTF/wiki/5Charlie-Round-1)
 
 [2020 5Charlie - Round 2](https://github.com/jtone2k8/CTF/wiki/5Charlie---Round-2)
 
