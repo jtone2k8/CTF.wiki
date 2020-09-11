@@ -1,4 +1,4 @@
-5Charlie May/June 2020 CTF
+5Charlie Round 2
 
 [A Tale of Two Cities - PPT Hidden locations](https://github.com/jtone2k8/CTF/blob/master/5Charlie%20-%20AToTC.pdf)
 
