@@ -26,7 +26,7 @@
 
 [Rats](https://github.com/jtone2k8/CTF/blob/master/5Charlie_3_rats.pdf)
 
-[Regular Crowd - Regex Parsing)[https://github.com/jtone2k8/CTF/blob/master/5Charlie_3_Regular%20Crowd.pdf]
+[Regular Crowd - Regex Parsing](https://github.com/jtone2k8/CTF/blob/master/5Charlie_3_Regular%20Crowd.pdf)
 
 [Retroll - ](https://github.com/jtone2k8/CTF/blob/master/5Charlie_3_retroll.pdf)
 
